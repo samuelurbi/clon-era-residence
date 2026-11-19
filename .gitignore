@@ -66,3 +66,5 @@ next-env.d.ts
 
 # Kit de pegado para GHL: se regenera con scripts/vibe-kit.mjs
 /_deploy
+!/bahia-mar-personalizacion/presentacion-masterplan/
+/bahia-mar-personalizacion/presentacion-masterplan/salida/

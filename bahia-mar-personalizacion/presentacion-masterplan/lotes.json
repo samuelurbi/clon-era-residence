@@ -1,0 +1,1400 @@
+[
+{
+"lote": "A-001",
+"tipo": "A",
+"etapa": 4,
+"area": 1004.58
+},
+{
+"lote": "A-002",
+"tipo": "A",
+"etapa": 4,
+"area": 1067.4
+},
+{
+"lote": "A-003",
+"tipo": "A",
+"etapa": 4,
+"area": 772.2
+},
+{
+"lote": "A-004",
+"tipo": "A",
+"etapa": 4,
+"area": 794.87
+},
+{
+"lote": "A-005",
+"tipo": "A",
+"etapa": 4,
+"area": 801.89
+},
+{
+"lote": "A-006",
+"tipo": "A",
+"etapa": 4,
+"area": 828.77
+},
+{
+"lote": "A-007",
+"tipo": "A",
+"etapa": 4,
+"area": 788.69
+},
+{
+"lote": "A-008",
+"tipo": "A",
+"etapa": 4,
+"area": 1228.17
+},
+{
+"lote": "A-009",
+"tipo": "A",
+"etapa": 4,
+"area": 932.0
+},
+{
+"lote": "A-010",
+"tipo": "A",
+"etapa": 4,
+"area": 883.19
+},
+{
+"lote": "A-011",
+"tipo": "A",
+"etapa": 4,
+"area": 811.64
+},
+{
+"lote": "A-012",
+"tipo": "A",
+"etapa": 4,
+"area": 832.55
+},
+{
+"lote": "A-013",
+"tipo": "A",
+"etapa": 4,
+"area": 840.4
+},
+{
+"lote": "A-014",
+"tipo": "A",
+"etapa": 4,
+"area": 813.31
+},
+{
+"lote": "A-015",
+"tipo": "A",
+"etapa": 4,
+"area": 922.55
+},
+{
+"lote": "A-016",
+"tipo": "A",
+"etapa": 4,
+"area": 848.54
+},
+{
+"lote": "A-017",
+"tipo": "A",
+"etapa": 4,
+"area": 762.77
+},
+{
+"lote": "A-018",
+"tipo": "A",
+"etapa": 4,
+"area": 1006.2
+},
+{
+"lote": "A-019",
+"tipo": "A",
+"etapa": 4,
+"area": 1225.01
+},
+{
+"lote": "A-020",
+"tipo": "A",
+"etapa": 4,
+"area": 1068.35
+},
+{
+"lote": "A-021",
+"tipo": "A",
+"etapa": 4,
+"area": 771.66
+},
+{
+"lote": "A-022",
+"tipo": "A",
+"etapa": 4,
+"area": 880.1
+},
+{
+"lote": "A-023",
+"tipo": "A",
+"etapa": 4,
+"area": 799.87
+},
+{
+"lote": "A-024",
+"tipo": "A",
+"etapa": 4,
+"area": 768.76
+},
+{
+"lote": "A-025",
+"tipo": "A",
+"etapa": 4,
+"area": 767.97
+},
+{
+"lote": "A-026",
+"tipo": "A",
+"etapa": 4,
+"area": 767.97
+},
+{
+"lote": "A-027",
+"tipo": "A",
+"etapa": 4,
+"area": 767.97
+},
+{
+"lote": "A-028",
+"tipo": "A",
+"etapa": 4,
+"area": 806.91
+},
+{
+"lote": "A-029",
+"tipo": "A",
+"etapa": 4,
+"area": 813.54
+},
+{
+"lote": "A-030",
+"tipo": "A",
+"etapa": 4,
+"area": 769.34
+},
+{
+"lote": "A-031",
+"tipo": "A",
+"etapa": 4,
+"area": 733.29
+},
+{
+"lote": "A-032",
+"tipo": "A",
+"etapa": 4,
+"area": 1014.84
+},
+{
+"lote": "B-001",
+"tipo": "B",
+"etapa": 4,
+"area": 928.76
+},
+{
+"lote": "B-002",
+"tipo": "B",
+"etapa": 4,
+"area": 822.83
+},
+{
+"lote": "B-003",
+"tipo": "B",
+"etapa": 4,
+"area": 795.65
+},
+{
+"lote": "D-040",
+"tipo": "D",
+"etapa": 3,
+"area": 646.22
+},
+{
+"lote": "D-041",
+"tipo": "D",
+"etapa": 3,
+"area": 604.61
+},
+{
+"lote": "D-042",
+"tipo": "D",
+"etapa": 3,
+"area": 569.86
+},
+{
+"lote": "D-043",
+"tipo": "D",
+"etapa": 3,
+"area": 569.03
+},
+{
+"lote": "D-044",
+"tipo": "D",
+"etapa": 3,
+"area": 696.56
+},
+{
+"lote": "D-045",
+"tipo": "D",
+"etapa": 3,
+"area": 568.07
+},
+{
+"lote": "D-046",
+"tipo": "D",
+"etapa": 3,
+"area": 694.45
+},
+{
+"lote": "D-047",
+"tipo": "D",
+"etapa": 3,
+"area": 713.87
+},
+{
+"lote": "D-048",
+"tipo": "D",
+"etapa": 3,
+"area": 803.22
+},
+{
+"lote": "D-049",
+"tipo": "D",
+"etapa": 3,
+"area": 724.28
+},
+{
+"lote": "D-050",
+"tipo": "D",
+"etapa": 3,
+"area": 643.52
+},
+{
+"lote": "D-051",
+"tipo": "D",
+"etapa": 3,
+"area": 609.52
+},
+{
+"lote": "D-052",
+"tipo": "D",
+"etapa": 3,
+"area": 762.03
+},
+{
+"lote": "D-053",
+"tipo": "D",
+"etapa": 3,
+"area": 671.04
+},
+{
+"lote": "D-054",
+"tipo": "D",
+"etapa": 3,
+"area": 1289.47
+},
+{
+"lote": "D-055",
+"tipo": "D",
+"etapa": 2,
+"area": 739.28
+},
+{
+"lote": "D-056",
+"tipo": "D",
+"etapa": 2,
+"area": 831.24
+},
+{
+"lote": "D-057",
+"tipo": "D",
+"etapa": 2,
+"area": 804.93
+},
+{
+"lote": "D-058",
+"tipo": "D",
+"etapa": 2,
+"area": 870.24
+},
+{
+"lote": "D-059",
+"tipo": "D",
+"etapa": 2,
+"area": 938.92
+},
+{
+"lote": "D-060",
+"tipo": "D",
+"etapa": 2,
+"area": 731.57
+},
+{
+"lote": "D-061",
+"tipo": "D",
+"etapa": 2,
+"area": 1222.16
+},
+{
+"lote": "D-062",
+"tipo": "D",
+"etapa": 2,
+"area": 810.64
+},
+{
+"lote": "D-063",
+"tipo": "D",
+"etapa": 2,
+"area": 1217.45
+},
+{
+"lote": "D-064",
+"tipo": "D",
+"etapa": 2,
+"area": 1047.58
+},
+{
+"lote": "D-065",
+"tipo": "D",
+"etapa": 2,
+"area": 1024.05
+},
+{
+"lote": "D-066",
+"tipo": "D",
+"etapa": 2,
+"area": 1305.94
+},
+{
+"lote": "D-067",
+"tipo": "D",
+"etapa": 2,
+"area": 1329.16
+},
+{
+"lote": "D-068",
+"tipo": "D",
+"etapa": 2,
+"area": 921.61
+},
+{
+"lote": "D-069",
+"tipo": "D",
+"etapa": 2,
+"area": 1124.37
+},
+{
+"lote": "D-070",
+"tipo": "D",
+"etapa": 2,
+"area": 848.1
+},
+{
+"lote": "D-071",
+"tipo": "D",
+"etapa": 2,
+"area": 1354.81
+},
+{
+"lote": "D-072",
+"tipo": "D",
+"etapa": 2,
+"area": 990.91
+},
+{
+"lote": "D-073",
+"tipo": "D",
+"etapa": 2,
+"area": 999.81
+},
+{
+"lote": "D-074",
+"tipo": "D",
+"etapa": 2,
+"area": 772.56
+},
+{
+"lote": "D-075",
+"tipo": "D",
+"etapa": 2,
+"area": 727.66
+},
+{
+"lote": "D-076",
+"tipo": "D",
+"etapa": 2,
+"area": 839.45
+},
+{
+"lote": "D-003",
+"tipo": "D",
+"etapa": 3,
+"area": 710.08
+},
+{
+"lote": "D-004",
+"tipo": "D",
+"etapa": 3,
+"area": 882.73
+},
+{
+"lote": "D-005",
+"tipo": "D",
+"etapa": 3,
+"area": 735.36
+},
+{
+"lote": "D-006",
+"tipo": "D",
+"etapa": 3,
+"area": 777.66
+},
+{
+"lote": "D-007",
+"tipo": "D",
+"etapa": 3,
+"area": 800.65
+},
+{
+"lote": "D-008",
+"tipo": "D",
+"etapa": 3,
+"area": 815.15
+},
+{
+"lote": "D-009",
+"tipo": "D",
+"etapa": 3,
+"area": 843.39
+},
+{
+"lote": "D-010",
+"tipo": "D",
+"etapa": 3,
+"area": 700.62
+},
+{
+"lote": "D-011",
+"tipo": "D",
+"etapa": 3,
+"area": 889.87
+},
+{
+"lote": "D-012",
+"tipo": "D",
+"etapa": 3,
+"area": 1054.18
+},
+{
+"lote": "D-013",
+"tipo": "D",
+"etapa": 3,
+"area": 776.08
+},
+{
+"lote": "D-014",
+"tipo": "D",
+"etapa": 3,
+"area": 790.16
+},
+{
+"lote": "D-015",
+"tipo": "D",
+"etapa": 3,
+"area": 834.48
+},
+{
+"lote": "D-016",
+"tipo": "D",
+"etapa": 3,
+"area": 907.19
+},
+{
+"lote": "D-017",
+"tipo": "D",
+"etapa": 3,
+"area": 637.13
+},
+{
+"lote": "D-018",
+"tipo": "D",
+"etapa": 3,
+"area": 531.32
+},
+{
+"lote": "D-019",
+"tipo": "D",
+"etapa": 3,
+"area": 714.85
+},
+{
+"lote": "D-020",
+"tipo": "D",
+"etapa": 3,
+"area": 605.95
+},
+{
+"lote": "D-021",
+"tipo": "D",
+"etapa": 3,
+"area": 796.28
+},
+{
+"lote": "D-022",
+"tipo": "D",
+"etapa": 3,
+"area": 701.0
+},
+{
+"lote": "D-023",
+"tipo": "D",
+"etapa": 3,
+"area": 710.35
+},
+{
+"lote": "D-024",
+"tipo": "D",
+"etapa": 3,
+"area": 730.49
+},
+{
+"lote": "D-025",
+"tipo": "D",
+"etapa": 3,
+"area": 826.59
+},
+{
+"lote": "D-026",
+"tipo": "D",
+"etapa": 3,
+"area": 535.2
+},
+{
+"lote": "D-027",
+"tipo": "D",
+"etapa": 3,
+"area": 494.22
+},
+{
+"lote": "D-028",
+"tipo": "D",
+"etapa": 3,
+"area": 713.8
+},
+{
+"lote": "D-029",
+"tipo": "D",
+"etapa": 3,
+"area": 685.11
+},
+{
+"lote": "D-030",
+"tipo": "D",
+"etapa": 3,
+"area": 637.11
+},
+{
+"lote": "D-031",
+"tipo": "D",
+"etapa": 3,
+"area": 696.59
+},
+{
+"lote": "D-032",
+"tipo": "D",
+"etapa": 3,
+"area": 1016.94
+},
+{
+"lote": "D-033",
+"tipo": "D",
+"etapa": 3,
+"area": 793.18
+},
+{
+"lote": "D-034",
+"tipo": "D",
+"etapa": 3,
+"area": 732.55
+},
+{
+"lote": "D-035",
+"tipo": "D",
+"etapa": 3,
+"area": 796.67
+},
+{
+"lote": "D-036",
+"tipo": "D",
+"etapa": 3,
+"area": 645.54
+},
+{
+"lote": "D-037",
+"tipo": "D",
+"etapa": 3,
+"area": 704.2
+},
+{
+"lote": "D-038",
+"tipo": "D",
+"etapa": 3,
+"area": 753.9
+},
+{
+"lote": "D-039",
+"tipo": "D",
+"etapa": 3,
+"area": 957.95
+},
+{
+"lote": "B-004",
+"tipo": "B",
+"etapa": 4,
+"area": 747.22
+},
+{
+"lote": "B-005",
+"tipo": "B",
+"etapa": 4,
+"area": 1127.39
+},
+{
+"lote": "B-006",
+"tipo": "B",
+"etapa": 4,
+"area": 773.59
+},
+{
+"lote": "B-007",
+"tipo": "B",
+"etapa": 4,
+"area": 754.14
+},
+{
+"lote": "B-008",
+"tipo": "B",
+"etapa": 4,
+"area": 754.14
+},
+{
+"lote": "B-009",
+"tipo": "B",
+"etapa": 4,
+"area": 754.33
+},
+{
+"lote": "B-010",
+"tipo": "B",
+"etapa": 4,
+"area": 729.71
+},
+{
+"lote": "B-011",
+"tipo": "B",
+"etapa": 4,
+"area": 1046.69
+},
+{
+"lote": "B-012",
+"tipo": "B",
+"etapa": 4,
+"area": 756.16
+},
+{
+"lote": "B-013",
+"tipo": "B",
+"etapa": 4,
+"area": 789.57
+},
+{
+"lote": "B-014",
+"tipo": "B",
+"etapa": 4,
+"area": 754.99
+},
+{
+"lote": "C-001",
+"tipo": "C",
+"etapa": 4,
+"area": 1404.01
+},
+{
+"lote": "C-002",
+"tipo": "C",
+"etapa": 4,
+"area": 1054.49
+},
+{
+"lote": "C-003",
+"tipo": "C",
+"etapa": 4,
+"area": 852.04
+},
+{
+"lote": "C-004",
+"tipo": "C",
+"etapa": 4,
+"area": 947.6
+},
+{
+"lote": "C-005",
+"tipo": "C",
+"etapa": 4,
+"area": 753.0
+},
+{
+"lote": "C-006",
+"tipo": "C",
+"etapa": 4,
+"area": 759.1
+},
+{
+"lote": "C-007",
+"tipo": "C",
+"etapa": 4,
+"area": 708.38
+},
+{
+"lote": "C-008",
+"tipo": "C",
+"etapa": 4,
+"area": 1060.35
+},
+{
+"lote": "C-009",
+"tipo": "C",
+"etapa": 4,
+"area": 997.0
+},
+{
+"lote": "C-010",
+"tipo": "C",
+"etapa": 4,
+"area": 1002.34
+},
+{
+"lote": "C-011",
+"tipo": "C",
+"etapa": 4,
+"area": 1043.9
+},
+{
+"lote": "C-012",
+"tipo": "C",
+"etapa": 4,
+"area": 1385.69
+},
+{
+"lote": "C-013",
+"tipo": "C",
+"etapa": 4,
+"area": 903.09
+},
+{
+"lote": "C-014",
+"tipo": "C",
+"etapa": 4,
+"area": 847.42
+},
+{
+"lote": "C-015",
+"tipo": "C",
+"etapa": 4,
+"area": 756.37
+},
+{
+"lote": "C-016",
+"tipo": "C",
+"etapa": 4,
+"area": 861.39
+},
+{
+"lote": "C-017",
+"tipo": "C",
+"etapa": 4,
+"area": 773.75
+},
+{
+"lote": "C-018",
+"tipo": "C",
+"etapa": 4,
+"area": 932.54
+},
+{
+"lote": "C-019",
+"tipo": "C",
+"etapa": 4,
+"area": 1002.2
+},
+{
+"lote": "C-020",
+"tipo": "C",
+"etapa": 4,
+"area": 1168.1
+},
+{
+"lote": "C-021",
+"tipo": "C",
+"etapa": 4,
+"area": 980.33
+},
+{
+"lote": "C-022",
+"tipo": "C",
+"etapa": 4,
+"area": 987.88
+},
+{
+"lote": "C-023",
+"tipo": "C",
+"etapa": 4,
+"area": 1029.56
+},
+{
+"lote": "C-024",
+"tipo": "C",
+"etapa": 4,
+"area": 981.47
+},
+{
+"lote": "D-001",
+"tipo": "D",
+"etapa": 3,
+"area": 690.73
+},
+{
+"lote": "D-002",
+"tipo": "D",
+"etapa": 3,
+"area": 653.71
+},
+{
+"lote": "D-077",
+"tipo": "D",
+"etapa": 2,
+"area": 693.48
+},
+{
+"lote": "D-078",
+"tipo": "D",
+"etapa": 2,
+"area": 863.42
+},
+{
+"lote": "D-079",
+"tipo": "D",
+"etapa": 2,
+"area": 1029.37
+},
+{
+"lote": "D-080",
+"tipo": "D",
+"etapa": 2,
+"area": 716.35
+},
+{
+"lote": "D-081",
+"tipo": "D",
+"etapa": 2,
+"area": 699.55
+},
+{
+"lote": "D-082",
+"tipo": "D",
+"etapa": 2,
+"area": 762.09
+},
+{
+"lote": "D-083",
+"tipo": "D",
+"etapa": 2,
+"area": 676.39
+},
+{
+"lote": "D-084",
+"tipo": "D",
+"etapa": 2,
+"area": 950.44
+},
+{
+"lote": "E-001",
+"tipo": "E",
+"etapa": 1,
+"area": 526.04
+},
+{
+"lote": "E-002",
+"tipo": "E",
+"etapa": 1,
+"area": 570.59
+},
+{
+"lote": "E-003",
+"tipo": "E",
+"etapa": 1,
+"area": 573.53
+},
+{
+"lote": "E-004",
+"tipo": "E",
+"etapa": 1,
+"area": 756.24
+},
+{
+"lote": "E-005",
+"tipo": "E",
+"etapa": 1,
+"area": 517.65
+},
+{
+"lote": "E-006",
+"tipo": "E",
+"etapa": 1,
+"area": 745.89
+},
+{
+"lote": "E-007",
+"tipo": "E",
+"etapa": 1,
+"area": 765.82
+},
+{
+"lote": "E-008",
+"tipo": "E",
+"etapa": 1,
+"area": 648.64
+},
+{
+"lote": "E-009",
+"tipo": "E",
+"etapa": 1,
+"area": 723.32
+},
+{
+"lote": "E-010",
+"tipo": "E",
+"etapa": 1,
+"area": 644.47
+},
+{
+"lote": "E-011",
+"tipo": "E",
+"etapa": 1,
+"area": 599.96
+},
+{
+"lote": "E-012",
+"tipo": "E",
+"etapa": 1,
+"area": 634.46
+},
+{
+"lote": "E-013",
+"tipo": "E",
+"etapa": 1,
+"area": 761.65
+},
+{
+"lote": "E-014",
+"tipo": "E",
+"etapa": 1,
+"area": 670.21
+},
+{
+"lote": "E-015",
+"tipo": "E",
+"etapa": 1,
+"area": 656.4
+},
+{
+"lote": "E-016",
+"tipo": "E",
+"etapa": 1,
+"area": 696.65
+},
+{
+"lote": "E-017",
+"tipo": "E",
+"etapa": 1,
+"area": 559.99
+},
+{
+"lote": "E-018",
+"tipo": "E",
+"etapa": 1,
+"area": 733.12
+},
+{
+"lote": "E-019",
+"tipo": "E",
+"etapa": 1,
+"area": 640.84
+},
+{
+"lote": "E-020",
+"tipo": "E",
+"etapa": 1,
+"area": 648.91
+},
+{
+"lote": "E-021",
+"tipo": "E",
+"etapa": 1,
+"area": 540.47
+},
+{
+"lote": "E-022",
+"tipo": "E",
+"etapa": 1,
+"area": 662.46
+},
+{
+"lote": "E-023",
+"tipo": "E",
+"etapa": 1,
+"area": 775.34
+},
+{
+"lote": "E-024",
+"tipo": "E",
+"etapa": 1,
+"area": 745.47
+},
+{
+"lote": "E-025",
+"tipo": "E",
+"etapa": 1,
+"area": 670.43
+},
+{
+"lote": "E-026",
+"tipo": "E",
+"etapa": 1,
+"area": 542.06
+},
+{
+"lote": "E-027",
+"tipo": "E",
+"etapa": 1,
+"area": 556.16
+},
+{
+"lote": "E-028",
+"tipo": "E",
+"etapa": 1,
+"area": 565.84
+},
+{
+"lote": "E-029",
+"tipo": "E",
+"etapa": 1,
+"area": 745.66
+},
+{
+"lote": "E-030",
+"tipo": "E",
+"etapa": 1,
+"area": 640.65
+},
+{
+"lote": "E-031",
+"tipo": "E",
+"etapa": 1,
+"area": 581.95
+},
+{
+"lote": "E-032",
+"tipo": "E",
+"etapa": 1,
+"area": 523.19
+},
+{
+"lote": "E-033",
+"tipo": "E",
+"etapa": 1,
+"area": 631.47
+},
+{
+"lote": "E-034",
+"tipo": "E",
+"etapa": 1,
+"area": 587.53
+},
+{
+"lote": "E-035",
+"tipo": "E",
+"etapa": 1,
+"area": 624.06
+},
+{
+"lote": "E-036",
+"tipo": "E",
+"etapa": 1,
+"area": 619.19
+},
+{
+"lote": "E-037",
+"tipo": "E",
+"etapa": 1,
+"area": 649.81
+},
+{
+"lote": "E-038",
+"tipo": "E",
+"etapa": 1,
+"area": 706.38
+},
+{
+"lote": "E-039",
+"tipo": "E",
+"etapa": 1,
+"area": 598.11
+},
+{
+"lote": "E-040",
+"tipo": "E",
+"etapa": 1,
+"area": 600.45
+},
+{
+"lote": "E-041",
+"tipo": "E",
+"etapa": 1,
+"area": 543.86
+},
+{
+"lote": "E-042",
+"tipo": "E",
+"etapa": 1,
+"area": 514.86
+},
+{
+"lote": "E-043",
+"tipo": "E",
+"etapa": 1,
+"area": 617.64
+},
+{
+"lote": "E-044",
+"tipo": "E",
+"etapa": 1,
+"area": 640.51
+},
+{
+"lote": "E-045",
+"tipo": "E",
+"etapa": 1,
+"area": 716.83
+},
+{
+"lote": "E-046",
+"tipo": "E",
+"etapa": 1,
+"area": 629.35
+},
+{
+"lote": "E-047",
+"tipo": "E",
+"etapa": 1,
+"area": 667.75
+},
+{
+"lote": "E-048",
+"tipo": "E",
+"etapa": 1,
+"area": 666.58
+},
+{
+"lote": "E-049",
+"tipo": "E",
+"etapa": 1,
+"area": 610.66
+},
+{
+"lote": "E-050",
+"tipo": "E",
+"etapa": 1,
+"area": 528.73
+},
+{
+"lote": "E-051",
+"tipo": "E",
+"etapa": 1,
+"area": 635.74
+},
+{
+"lote": "E-052",
+"tipo": "E",
+"etapa": 1,
+"area": 571.2
+},
+{
+"lote": "E-053",
+"tipo": "E",
+"etapa": 1,
+"area": 594.76
+},
+{
+"lote": "E-054",
+"tipo": "E",
+"etapa": 1,
+"area": 571.22
+},
+{
+"lote": "E-055",
+"tipo": "E",
+"etapa": 1,
+"area": 530.14
+},
+{
+"lote": "E-056",
+"tipo": "E",
+"etapa": 1,
+"area": 624.99
+},
+{
+"lote": "E-057",
+"tipo": "E",
+"etapa": 2,
+"area": 795.94
+},
+{
+"lote": "E-058",
+"tipo": "E",
+"etapa": 2,
+"area": 766.81
+},
+{
+"lote": "E-059",
+"tipo": "E",
+"etapa": 2,
+"area": 712.57
+},
+{
+"lote": "E-060",
+"tipo": "E",
+"etapa": 2,
+"area": 768.91
+},
+{
+"lote": "E-061",
+"tipo": "E",
+"etapa": 2,
+"area": 817.59
+},
+{
+"lote": "E-062",
+"tipo": "E",
+"etapa": 2,
+"area": 957.12
+},
+{
+"lote": "E-063",
+"tipo": "E",
+"etapa": 2,
+"area": 1101.92
+},
+{
+"lote": "E-064",
+"tipo": "E",
+"etapa": 2,
+"area": 745.35
+},
+{
+"lote": "E-065",
+"tipo": "E",
+"etapa": 2,
+"area": 713.82
+},
+{
+"lote": "E-066",
+"tipo": "E",
+"etapa": 2,
+"area": 960.72
+},
+{
+"lote": "E-067",
+"tipo": "E",
+"etapa": 2,
+"area": 968.0
+},
+{
+"lote": "E-068",
+"tipo": "E",
+"etapa": 2,
+"area": 793.52
+},
+{
+"lote": "E-069",
+"tipo": "E",
+"etapa": 2,
+"area": 936.99
+},
+{
+"lote": "E-070",
+"tipo": "E",
+"etapa": 2,
+"area": 865.64
+},
+{
+"lote": "E-071",
+"tipo": "E",
+"etapa": 2,
+"area": 684.97
+},
+{
+"lote": "E-072",
+"tipo": "E",
+"etapa": 2,
+"area": 680.29
+},
+{
+"lote": "E-073",
+"tipo": "E",
+"etapa": 2,
+"area": 611.85
+},
+{
+"lote": "E-074",
+"tipo": "E",
+"etapa": 2,
+"area": 670.33
+},
+{
+"lote": "E-075",
+"tipo": "E",
+"etapa": 2,
+"area": 658.73
+},
+{
+"lote": "E-076",
+"tipo": "E",
+"etapa": 2,
+"area": 700.16
+},
+{
+"lote": "E-077",
+"tipo": "E",
+"etapa": 2,
+"area": 643.6
+},
+{
+"lote": "E-078",
+"tipo": "E",
+"etapa": 2,
+"area": 644.4
+},
+{
+"lote": "E-079",
+"tipo": "E",
+"etapa": 2,
+"area": 656.97
+}
+]
