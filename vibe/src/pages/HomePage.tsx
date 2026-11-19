@@ -8,6 +8,7 @@ import { Pillars } from '@/components/home/Pillars';
 import { PillarsMedia } from '@/components/home/PillarsMedia';
 import { Concept } from '@/components/home/Concept';
 import { Location } from '@/components/home/Location';
+import { MasterPlan } from '@/components/home/MasterPlan';
 import { VillasPreview } from '@/components/home/VillasPreview';
 import { AmenitiesIntro } from '@/components/home/AmenitiesIntro';
 import { Amenities } from '@/components/sections/Amenities';
@@ -36,6 +37,7 @@ export function HomePage() {
       <PillarsMedia />
       <Concept />
       <Location />
+      <MasterPlan />
       <VillasPreview />
       <AmenitiesIntro />
       <Amenities />

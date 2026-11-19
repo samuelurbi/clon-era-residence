@@ -2541,6 +2541,82 @@ html.phone-landscape .contact-s_email {
   }
 }
 
+/* --------------------------------------------------------
+ *  Master plan (components/home/MasterPlan.tsx, 19-11-2026)
+ *
+ *  El plano es un PNG/WebP con alfa sobre el crema de la sección.
+ *  Escritorio: plano a la izquierda (alto acotado a la pantalla para
+ *  que se vea entero) y leyenda HTML a la derecha. Tablet y móvil:
+ *  apilado, plano a todo el ancho y enlace a la versión de 2400 px
+ *  para ampliar con los dedos.
+ * -------------------------------------------------------- */
+.mp_layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+  gap: 4rem;
+  align-items: start;
+  padding: 0 2.5rem;
+}
+.mp_figure { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.mp_tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 2rem; margin-bottom: 2rem; }
+.mp_tab {
+  background: none;
+  border: 0;
+  padding: .5rem 0;
+  color: inherit;
+  opacity: .55;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+  transition: opacity .3s, border-color .3s;
+}
+.mp_tab:hover { opacity: .85; }
+.mp_tab.is-active { opacity: 1; border-bottom-color: currentColor; }
+.mp_tab:focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+.mp_img-link { display: block; width: 100%; text-align: center; }
+.mp_img {
+  display: inline-block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 82svh;
+}
+.mp_zoom { margin-top: 1.25rem; color: inherit; text-decoration: none; opacity: .7; }
+.mp_zoom:hover { opacity: 1; }
+.mp_legend { padding-top: 4.5rem; }
+.mp_legend_title { margin: 0 0 1rem; }
+.mp_list { list-style: none; margin: 0; padding: 0; display: grid; gap: .65rem; }
+.mp_item { display: flex; align-items: center; gap: .75em; margin: 0; }
+.mp_swatch {
+  flex: none;
+  width: 1.6em;
+  height: 1em;
+  border: 1px solid var(--_global-colors---base-1000--30);
+}
+.mp_swatch--line { height: .35em; border: 0; }
+.mp_letter { opacity: .6; }
+.mp_note { opacity: .6; margin: 0; }
+
+@media screen and (max-width: 991px) {
+  .mp_layout { grid-template-columns: 1fr; gap: 2.5rem; padding: 0 1.5rem; }
+  .mp_img { max-height: none; width: 100%; }
+  .mp_legend { padding-top: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; }
+  .mp_legend > .u-32 { display: none; }
+  .mp_legend_title { grid-row: 1; }
+  .mp_legend .mp_list { grid-row: 2; }
+  .mp_note { grid-column: 1 / -1; margin-top: 2rem; }
+}
+@media screen and (min-width: 600px) and (max-width: 991px) {
+  /* iPad: el plano general es vertical; a todo el ancho mediría más que la pantalla. */
+  .mp_img { width: auto; max-width: 100%; max-height: 85svh; }
+}
+@media screen and (max-width: 599px) {
+  .mp_layout { padding: 0 1rem; }
+  .mp_legend { grid-template-columns: 1fr; }
+  .mp_legend_title, .mp_legend .mp_list { grid-row: auto; }
+  .mp_legend > .u-32 { display: block; }
+  .mp_tabs { gap: .25rem 1.25rem; }
+}
+
 
 /* ========================================================
    ajustes propios (de globals.css)

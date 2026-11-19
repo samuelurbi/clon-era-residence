@@ -11,7 +11,7 @@
  */
 
 import { Lang, localize, useLang } from '@/animations';
-import { AmenitiesIntro, Arch, Architecture, Concept, Developer, Hero, Location, Pillars, PillarsMedia, SpaceToLive, VillasPreview } from '@/components-home';
+import { AmenitiesIntro, Arch, Architecture, Concept, Developer, Hero, Location, MasterPlan, Pillars, PillarsMedia, SpaceToLive, VillasPreview } from '@/components-home';
 import { Breadcrumbs, ScrollRail } from '@/components-layout';
 import { Amenities, BookACall, ComingSoonMain, ContactMain, LegalMain, LightboxModal, RelatedVillas, SeaViewsCta, VillaArch, VillaDetail, VillasListing } from '@/components-pages';
 import { CRUMB, CTA_IMAGES, EMAIL, PAGE_META, PHONE, Villa, localizeVilla, villaBySlug, villaCards, villas } from '@/data';
@@ -272,6 +272,7 @@ export function ContactPage() {
 
 
 
+
 export function HomePage() {
   /* La home lleva el título completo, sin sufijo (como en Next). */
   const lang = useLang();
@@ -287,6 +288,7 @@ export function HomePage() {
       <PillarsMedia />
       <Concept />
       <Location />
+      <MasterPlan />
       <VillasPreview />
       <AmenitiesIntro />
       <Amenities />
