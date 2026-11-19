@@ -57,7 +57,7 @@ const porTipo = (ls) => Object.keys(TIPOS).map((t) => [t, ls.filter((l) => l.tip
 const swatch = (t) => `<span class="sw" style="background:${TIPOS[t].color}"></span>`;
 
 let n = 0;
-const total = 14;
+const total = 16; // v2: + Etapas I y III con plano (v1 tenía 14)
 function slide(clase, seccion, cuerpo, conPie = true) {
   n += 1;
   const pie = seccion && conPie
@@ -127,7 +127,7 @@ S.push(slide('entorno oscuro', 'Entorno', `
   </div>`));
 }
 
-for (const [e, img] of [[2, 'plano-etapa-2.jpg'], [4, 'plano-etapa-4.jpg']]) {
+for (const [e, img] of [1, 2, 3, 4].map((k) => [k, `plano-etapa-${k}.jpg`])) {
   const ls = de((l) => l.etapa === e);
   const [lo, hi] = rango(ls);
   S.push(slide('plano claro', `Etapa ${ROMANO[e]}`, `

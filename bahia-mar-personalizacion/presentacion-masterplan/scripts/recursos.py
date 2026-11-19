@@ -79,7 +79,7 @@ def mapas():
 
 def planos():
     src = os.path.join(MP, 'salida')
-    for n in ('general', 'etapa-2', 'etapa-4'):
+    for n in ('general', 'etapa-1', 'etapa-2', 'etapa-3', 'etapa-4'):
         im = Image.open(os.path.join(src, f'masterplan-{n}-2400.webp')).convert('RGBA')
         fondo = Image.new('RGBA', im.size, tuple(int(c) for c in CREMA) + (255,))
         fondo.alpha_composite(im)

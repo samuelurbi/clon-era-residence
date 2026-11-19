@@ -33,6 +33,10 @@ LAMINAS = {
     'masterplan-general': 'MASTER PLAN CON AREAS DE LOTES BLANCO.png',
     'masterplan-etapa-2': '6.png',
     'masterplan-etapa-4': '8.png',
+    # Etapas I y III: no vinieron en PNG; son las páginas 2 y 4 de la imagen
+    # fusionada del PSB (ver presentacion-masterplan/scripts/psb-paginas.py).
+    'masterplan-etapa-1': ('../psb-paginas/psb-pag1.png', (0xCF, 0xF8, 0xF5)),
+    'masterplan-etapa-3': ('../psb-paginas/psb-pag3.png', (0xCF, 0xF8, 0xF5)),
 }
 ANCHOS = (800, 1200, 1600, 2400)
 
@@ -68,7 +72,7 @@ def mascara_plano(rgb):
     return (y0, y1, x0, x1), plano
 
 
-def recolorear(rgb):
+def recolorear(rgb, laguna=None):
     f = rgb.astype(np.float32)
     r, g, b = f[..., 0], f[..., 1], f[..., 2]
     lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255.0
@@ -80,6 +84,12 @@ def recolorear(rgb):
     out = out * (1 - w) + ARENA * w
     # lagunas: cian claro (b y g muy por encima de r)
     cian = np.clip(((b - r) - 30) / 30.0, 0, 1) * np.clip((lum - 0.55) / 0.1, 0, 1)
+    if laguna is not None:
+        # En el PSB la laguna es #CFF8F5 (en los PNG, #BDF8F5) y el detector de
+        # arriba solo la pilla a medias: se añade la cercanía a su color exacto.
+        d = np.sqrt(((f - np.array(laguna, np.float32)) ** 2).sum(axis=2))
+        # Radio 30: el gris de estacionamientos (#E0E0E0) queda a 36, fuera.
+        cian = np.maximum(cian, np.clip(1 - d / 30.0, 0, 1))
     w = cian[..., None]
     out = out * (1 - w) + AGUA * w
     return np.clip(out + 0.5, 0, 255).astype(np.uint8)
@@ -89,10 +99,11 @@ def main(src, dst):
     os.makedirs(dst, exist_ok=True)
     resumen = {}
     for nombre, archivo in LAMINAS.items():
+        archivo, laguna = archivo if isinstance(archivo, tuple) else (archivo, None)
         im = Image.open(os.path.join(src, archivo)).convert('RGB')
         rgb = np.asarray(im)
         (y0, y1, x0, x1), plano = mascara_plano(rgb)
-        sub = recolorear(rgb[y0:y1, x0:x1])
+        sub = recolorear(rgb[y0:y1, x0:x1], laguna)
         alfa = (plano * 255).astype(np.uint8)
         rgba = Image.fromarray(np.dstack([sub, alfa]), 'RGBA')
         resumen[nombre] = {'origen': archivo, 'recorte': [int(x0), int(y0), int(x1), int(y1)], 'tam': list(rgba.size), 'salidas': {}}
