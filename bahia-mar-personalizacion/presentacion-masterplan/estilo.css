@@ -144,3 +144,8 @@ td .sw { width: 14px; height: 10px; margin-right: 8px; vertical-align: 0; }
 .contacto .kicker { justify-content: center; margin-bottom: 10px; opacity: .7; font-size: 14px; }
 .contacto > div:nth-child(4) { grid-column: 1 / 3; }
 .cierre .nota { margin-top: 48px; }
+
+/* ---------- etapas de desarrollo (v3) ---------- */
+.etapas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 40px; margin-top: 30px; }
+.etapas-grid .amen { font-size: 15px; line-height: 1.5; }
+.etapa-u { font-size: 15px; line-height: 1.5; margin: 10px 0 0; }

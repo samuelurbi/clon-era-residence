@@ -79,7 +79,7 @@ def mapas():
 
 def planos():
     src = os.path.join(MP, 'salida')
-    for n in ('general', 'etapa-1', 'etapa-2', 'etapa-3', 'etapa-4'):
+    for n in ('general', 'etapas', 'etapa-1', 'etapa-2', 'etapa-3', 'etapa-4'):
         im = Image.open(os.path.join(src, f'masterplan-{n}-2400.webp')).convert('RGBA')
         fondo = Image.new('RGBA', im.size, tuple(int(c) for c in CREMA) + (255,))
         fondo.alpha_composite(im)
@@ -87,8 +87,16 @@ def planos():
 
 
 def villas():
-    for archivo, nombre in (('PT2 3.png', 'villa-esencia'), ('PT2 4.png', 'villa-armonia')):
-        a = np.array(Image.open(os.path.join(MP, 'png', archivo)).convert('RGB'))
+    # PT2 2, 5 y 6 llegaron en la parte 2 del zip (parte-2/PNG).
+    for archivo, nombre in (('PT2 2.png', 'villa-horizonte'), ('PT2 3.png', 'villa-esencia'), ('PT2 4.png', 'villa-armonia'),
+                            ('PT2 5.png', 'villa-ambar'), ('PT2 6.png', 'villa-remanso')):
+        ruta = os.path.join(MP, 'png', archivo)
+        if not os.path.exists(ruta):
+            ruta = os.path.join(MP, 'parte-2', 'PNG', archivo)
+        im = Image.open(ruta).convert('RGBA')
+        fondo = Image.new('RGB', im.size, 'white')
+        fondo.paste(im, mask=im.getchannel('A'))
+        a = np.array(fondo)
         zona = a[700:5700, 2700:]
         tinta = zona.min(axis=2) < 235
         ys, xs = np.where(tinta)

@@ -26,3 +26,12 @@ crema #EFEEE9 y verde #04332F, fondos planos.
   páginas 1 y 3) y pasan por la misma receta de `scripts/masterplan-recorte.py`.
 - `Bahia-Mar-Master-Plan-original-Drive.pdf`: los 9 PNG del zip tal cual,
   una por página, en JPEG calidad 76 a 9933 px (`scripts/original-drive.py`).
+- `Bahia-Mar-Master-Plan-v3.pdf`: 20 láminas; suma lo útil de la parte 2 del zip
+  (-1-002, 19-11-2026): la lámina «Etapas de desarrollo y amenidades principales»
+  (4.png) y las villas A, D y E (PT2 2, 5 y 6). `construir.mjs` falla si las
+  unidades por etapa del folleto no cuadran con `lotes.json`.
+- `Bahia-Mar-Master-Plan-original-Drive-completo.pdf`: los 17 PNG de las dos
+  partes, sin retocar, a 8000 px y JPEG calidad 74 (`original-drive.py 74 8000 --completo`).
+
+`exportar.mjs` genera la versión de su constante `VERSION` (ahora v3); v1 y v2
+no se regeneran.

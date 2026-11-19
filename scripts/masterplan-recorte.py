@@ -37,6 +37,8 @@ LAMINAS = {
     # fusionada del PSB (ver presentacion-masterplan/scripts/psb-paginas.py).
     'masterplan-etapa-1': ('../psb-paginas/psb-pag1.png', (0xCF, 0xF8, 0xF5)),
     'masterplan-etapa-3': ('../psb-paginas/psb-pag3.png', (0xCF, 0xF8, 0xF5)),
+    # Parte 2 del zip (19-11-2026): «Etapas de desarrollo y amenidades principales».
+    'masterplan-etapas': '../parte-2/PNG/4.png',
 }
 ANCHOS = (800, 1200, 1600, 2400)
 

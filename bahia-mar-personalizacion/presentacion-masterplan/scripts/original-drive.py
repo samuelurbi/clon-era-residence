@@ -7,7 +7,9 @@ JPEG (los PNG pesan 0,7-14,5 MB cada uno) y se ponen una por página en A3
 apaisado (420 x 297 mm, la misma proporción que sus 9933 x 7015 px).
 
 Uso, desde la raíz del repo:
-    python -I bahia-mar-personalizacion/presentacion-masterplan/scripts/original-drive.py [calidad] [ancho]
+    python -I bahia-mar-personalizacion/presentacion-masterplan/scripts/original-drive.py [calidad] [ancho] [--completo]
+
+--completo: las 17 láminas de las dos partes del zip (-1-001 y -1-002).
 
 Por defecto calidad 76 y ancho completo (9933 px = 600 ppp en A3), que aguanta
 el zoom. Si pasa de ~25 MB, bajar la calidad o el ancho.
@@ -24,8 +26,12 @@ import pymupdf  # noqa: E402
 Image.MAX_IMAGE_PIXELS = None
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PRES = os.path.dirname(AQUI)
-PNG = os.path.join(PRES, '..', 'masterplan-2026-11-18', 'png')
-SALIDA = os.path.join(PRES, 'salida', 'Bahia-Mar-Master-Plan-original-Drive.pdf')
+MP = os.path.join(PRES, '..', 'masterplan-2026-11-18')
+PNG = os.path.join(MP, 'png')
+PNG2 = os.path.join(MP, 'parte-2', 'PNG')   # parte -1-002 del zip
+COMPLETO = '--completo' in sys.argv
+sys.argv = [a for a in sys.argv if a != '--completo']
+SALIDA = os.path.join(PRES, 'salida', 'Bahia-Mar-Master-Plan-original-Drive' + ('-completo' if COMPLETO else '') + '.pdf')
 
 # Orden lógico del folleto: ubicación -> conjunto -> etapas -> villas.
 ORDEN = [
@@ -40,13 +46,23 @@ ORDEN = [
     'PT2 4.png',                                 # Villa Remanso (tipo C)
 ]
 
+# Las 17 láminas de las dos partes, en el orden del folleto (numeración de los
+# propios archivos: 0-8 y PT2 1-6; los dos «MASTER PLAN CON AREAS» van tras el 3).
+ORDEN_COMPLETO = [
+    (PNG2, '0.png'), (PNG, '1.png'), (PNG, '2.png'), (PNG2, '3.png'),
+    (PNG, 'MASTER PLAN CON AREAS DE LOTES.png'), (PNG, 'MASTER PLAN CON AREAS DE LOTES BLANCO.png'),
+    (PNG2, '4.png'), (PNG2, '5.png'), (PNG, '6.png'), (PNG2, '7.png'), (PNG, '8.png'),
+    (PNG, 'PT2 1.png'), (PNG2, 'PT2 2.png'), (PNG, 'PT2 3.png'), (PNG, 'PT2 4.png'), (PNG2, 'PT2 5.png'), (PNG2, 'PT2 6.png'),
+]
+LISTA = ORDEN_COMPLETO if COMPLETO else [(PNG, n) for n in ORDEN]
+
 calidad = int(sys.argv[1]) if len(sys.argv) > 1 else 76  # 82 daba 27,3 MB
 ancho = int(sys.argv[2]) if len(sys.argv) > 2 else None
 
 doc = pymupdf.open()
 W, H = 420 / 25.4 * 72, 297 / 25.4 * 72
-for nombre in ORDEN:
-    im = Image.open(os.path.join(PNG, nombre))
+for carpeta, nombre in LISTA:
+    im = Image.open(os.path.join(carpeta, nombre))
     if im.mode in ('RGBA', 'LA', 'P'):
         im = im.convert('RGBA')
         fondo = Image.new('RGB', im.size, 'white')

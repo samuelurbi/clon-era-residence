@@ -57,7 +57,7 @@ const porTipo = (ls) => Object.keys(TIPOS).map((t) => [t, ls.filter((l) => l.tip
 const swatch = (t) => `<span class="sw" style="background:${TIPOS[t].color}"></span>`;
 
 let n = 0;
-const total = 16; // v2: + Etapas I y III con plano (v1 tenía 14)
+const total = 20; // v3: + etapas de desarrollo y villas A, D y E (v2: 16; v1: 14)
 function slide(clase, seccion, cuerpo, conPie = true) {
   n += 1;
   const pie = seccion && conPie
@@ -127,6 +127,35 @@ S.push(slide('entorno oscuro', 'Entorno', `
   </div>`));
 }
 
+/* Lámina 4.png de la parte 2 del zip: «Etapas de desarrollo y amenidades
+   principales». Amenidades y unidades: capas de texto del PSB pt1 (fila 1,
+   columna 2). Las unidades se comprueban contra lotes.json: si no cuadran,
+   falla la construcción en vez de publicar una cifra distinta. */
+const DESARROLLO = [
+  { e: 1, color: '#748682', amen: ['Recepción', 'Gym', 'Parque infantil', 'Canchas', 'Restaurantes', 'Lagunas', 'Centro de atención integral', 'Estacionamientos', 'Comercio', 'Hotel boutique', 'Coworking'], unidades: { E: 56 } },
+  { e: 2, color: '#95b4ae', amen: ['Spa, chozas y meditación', 'Aguas termales', 'Parque infantil', 'Laguna', 'Zona boscosa y río', 'Zona de senderismo', 'Cascada', 'Estacionamientos'], unidades: { D: 30, E: 23 } },
+  { e: 3, color: '#425c5b', amen: ['Restaurantes', 'Lagunas', 'Estacionamientos'], unidades: { D: 54 } },
+  { e: 4, color: '#1e3e3b', amen: ['Casa club', 'Restaurantes', 'Salón de fiestas', 'Lagunas', 'Zona de parrilla', 'Piscinas', 'Estacionamientos'], unidades: { A: 32, B: 14, C: 24 } },
+];
+for (const d of DESARROLLO) {
+  for (const [t, u] of Object.entries(d.unidades)) {
+    const real = de((l) => l.etapa === d.e && l.tipo === t).length;
+    if (real !== u) throw new Error(`Etapa ${d.e}, tipo ${t}: el folleto dice ${u} y lotes.json ${real}`);
+  }
+}
+S.push(slide('plano claro', 'Etapas de desarrollo', `
+  <div class="plano-img"><img src="img/plano-etapas.jpg" alt=""></div>
+  <div class="plano-txt">
+    <p class="kicker">Etapas de desarrollo y amenidades principales</p>
+    <h2>Cuatro etapas. Una visión que evoluciona junto al${NB}paisaje.</h2>
+    <p class="cuerpo">Bahía Mar ha sido concebido como un destino integral desarrollado en cuatro etapas complementarias. Cada una incorpora diferentes tipologías de villas, amenidades y experiencias, manteniendo una misma visión de bienestar, conexión y${NB}exclusividad.</p>
+    <div class="etapas-grid">${DESARROLLO.map((d) => `<div>
+      <p class="kicker sm"><span class="sw" style="background:${d.color}"></span>Etapa ${ROMANO[d.e]}</p>
+      <ul class="amen">${d.amen.map((a) => `<li>${a}</li>`).join('')}</ul>
+      <p class="etapa-u">${Object.entries(d.unidades).map(([t, u]) => `${TIPOS[t].villa}: <b>${u}</b>`).join('<br>')}</p>
+    </div>`).join('')}</div>
+  </div>`));
+
 for (const [e, img] of [1, 2, 3, 4].map((k) => [k, `plano-etapa-${k}.jpg`])) {
   const ls = de((l) => l.etapa === e);
   const [lo, hi] = rango(ls);
@@ -173,6 +202,15 @@ S.push(slide('villas claro', 'Tipos de villa', `
 
 const VILLAS = [
   {
+    t: 'A', img: 'villa-horizonte.jpg',
+    parrafos: [
+      'Villa Horizonte, tipo A de Bahía Mar, es una residencia de lujo diseñada para quienes buscan una experiencia de vida exclusiva en República Dominicana, rodeada de naturaleza, amplitud y vistas privilegiadas.',
+      'Su arquitectura contemporánea combina interiores elegantes, grandes áreas sociales y exteriores diseñados para el descanso: piscina, solárium, fogata, picuzzi, terrazas y espacios lounge. Cada ambiente ofrece una experiencia diferente, desde una cena frente al paisaje hasta una tarde junto al agua o una noche alrededor del fuego.',
+      'Más que una villa, propone una experiencia residencial tipo resort privado. El interior y el exterior se conectan de manera fluida, mientras la arquitectura acompaña el terreno y permite descubrir el paisaje tropical desde cada nivel.',
+    ],
+    lista: ['4 habitaciones', '4 baños completos', 'Medio baño', '2 salas', '1 comedor', '1 cocina', '1 piscina', 'Picuzzi', 'Terrazas', 'Solárium', 'Zona BBQ', 'Fogata', 'Área de servicio*'],
+  },
+  {
     t: 'B', img: 'villa-esencia.jpg',
     parrafos: [
       'Villa Esencia, tipo B de Bahía Mar, es una residencia de lujo de dos niveles, diseñada para quienes buscan una propuesta exclusiva, más compacta y eficiente, sin renunciar a la amplitud visual, la elegancia arquitectónica ni a la conexión con el paisaje.',
@@ -190,6 +228,25 @@ const VILLAS = [
     ],
     lista: ['2 habitaciones', '2 baños completos', 'Medio baño', '1 sala', '1 comedor', '1 cocina', '1 piscina', 'Picuzzi', 'Terrazas', 'Solárium', 'Zona BBQ', 'Fogata', 'Área de servicio*'],
   },
+  {
+    t: 'D', img: 'villa-ambar.jpg',
+    parrafos: [
+      'Villa Ámbar, tipo D de Bahía Mar, parte de la idea de vivir el paisaje desde una arquitectura de un solo nivel, abierta, natural y conectada con el clima caribeño.',
+      'Su diseño se organiza de manera lineal, separando con claridad las áreas privadas, sociales y exteriores. La zona de dormitorios se desarrolla hacia un lado de la vivienda, mientras la cocina, el comedor y la sala se integran con las terrazas y las áreas abiertas.',
+      'El proyecto no se plantea como una vivienda cerrada, sino como una secuencia de espacios que se expanden hacia el exterior. La terraza, el picuzzi, el solárium, la piscina, la zona BBQ y la terraza de fogata forman parte activa de la experiencia diaria.',
+    ],
+    // En el PSB «Medio baño» y «Área de servicio» existen pero están OCULTOS en D y E.
+    lista: ['2 habitaciones', '2 baños completos', '1 sala', '1 comedor', '1 cocina', '1 piscina', 'Picuzzi', 'Terrazas', 'Solárium', 'Zona BBQ', 'Fogata'],
+  },
+  {
+    t: 'E', img: 'villa-remanso.jpg',
+    parrafos: [
+      'Villa Remanso, tipo E de Bahía Mar, es una residencia de dos niveles diseñada para aprovechar las visuales hacia el horizonte, el paisaje tropical y el entorno natural de Las Terrenas, en República Dominicana.',
+      'La villa se desarrolla mediante una arquitectura tropical contemporánea de carácter cálido, rústico y natural. Su propuesta combina piedra clara, madera, microcemento en tonos arena, terrazas abiertas, pérgolas, vegetación tropical y espacios exteriores pensados para disfrutar el clima caribeño.',
+      'Los ambientes principales se orientan hacia el paisaje. La cocina, el comedor, la sala, los dormitorios y las terrazas se abren hacia el exterior, generando una relación constante con la luz natural, la vegetación, la piscina y el horizonte.',
+    ],
+    lista: ['3 habitaciones', '3 baños completos', '1 sala', '1 comedor', '1 cocina', '1 piscina', 'Picuzzi', 'Terrazas', 'Solárium', 'Zona BBQ', 'Fogata'],
+  },
 ];
 for (const v of VILLAS) {
   const T = TIPOS[v.t];
@@ -201,7 +258,7 @@ for (const v of VILLAS) {
     <p class="frase">${ligar(T.frase)}</p>
     ${v.parrafos.map((p) => `<p class="cuerpo">${ligar(p)}</p>`).join('')}
     <ul class="specs">${v.lista.map((x) => `<li>${x}</li>`).join('')}</ul>
-    <p class="nota">*Incluye 1 baño de servicio independiente, no contabilizado dentro del número de baños principales de la villa. ${ls.length}${NB}lotes tipo ${v.t} en el master plan.</p>
+    <p class="nota">${v.lista.some((x) => x.endsWith('*')) ? '*Incluye 1 baño de servicio independiente, no contabilizado dentro del número de baños principales de la villa. ' : ''}${ls.length}${NB}lotes tipo ${v.t} en el master plan.</p>
   </div>
   <div class="villa1-img"><img src="img/${v.img}" alt=""></div>`));
 }

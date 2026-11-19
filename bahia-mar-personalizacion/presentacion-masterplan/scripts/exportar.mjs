@@ -70,8 +70,8 @@ const informe = await page.evaluate(() => {
 console.log(`láminas: ${informe.laminas} · fuentes: ${informe.fuentes.map(([f, ok]) => `${f} ${ok ? 'ok' : 'NO'}`).join(', ')} · letra mínima: ${informe.minimo}px (${(informe.minimo * 0.2646).toFixed(1)} mm en A3)`);
 console.log(informe.fallos.length ? informe.fallos.join('\n') : 'sin fallos de maquetación');
 
-/* La v1 (14 láminas) se congeló como Bahia-Mar-Master-Plan-v1.pdf; esta genera la v2. */
-const VERSION = 'v2';
+/* v1 (14 láminas) y v2 (16) están congeladas en salida/; esto genera la v3 (20). */
+const VERSION = 'v3';
 const pdf = join(salida, `Bahia-Mar-Master-Plan-${VERSION}.pdf`);
 await page.pdf({ path: pdf, width: '420mm', height: '297mm', printBackground: true, preferCSSPageSize: true });
 console.log(`PDF: ${pdf} · ${(statSync(pdf).size / 1024 / 1024).toFixed(2)} MB`);
