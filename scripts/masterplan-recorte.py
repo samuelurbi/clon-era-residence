@@ -39,6 +39,12 @@ LAMINAS = {
     'masterplan-etapa-3': ('../psb-paginas/psb-pag3.png', (0xCF, 0xF8, 0xF5)),
     # Parte 2 del zip (19-11-2026): «Etapas de desarrollo y amenidades principales».
     'masterplan-etapas': '../parte-2/PNG/4.png',
+    # v4: la misma lámina SIN los cuadraditos ni las líneas de puntos que unían
+    # cada etapa con su texto (en la presentación se redibujan en SVG, enteros).
+    # Cajas exactas de las capas «TEXTOS ETAPAS» del PSB pt1 (fila 1, col. 2).
+    'masterplan-etapas-limpio': {'archivo': '../parte-2/PNG/4.png', 'limpiar': [
+        (4905, 811, 4988, 894), (4081, 2623, 4164, 2706), (3315, 3699, 3398, 3782), (4230, 5236, 4313, 5319),
+        (5002, 841, 6910, 859), (4164, 2655, 6912, 2673), (3370, 3731, 6928, 3749), (4326, 5265, 6924, 5283)]},
 }
 ANCHOS = (800, 1200, 1600, 2400)
 
@@ -74,6 +80,18 @@ def mascara_plano(rgb):
     return (y0, y1, x0, x1), plano
 
 
+def limpiar(rgb, cajas, pad=10):
+    """Borra cada caja interpolando en vertical entre la fila de encima y la de debajo."""
+    a = rgb.astype(np.float32).copy()
+    for x0, y0, x1, y1 in cajas:
+        x0, y0, x1, y1 = x0 - pad, y0 - pad, x1 + pad, y1 + pad
+        arriba, abajo = a[y0 - 1, x0:x1], a[y1, x0:x1]
+        for y in range(y0, y1):
+            t = (y - y0 + 1) / (y1 - y0 + 1)
+            a[y, x0:x1] = arriba * (1 - t) + abajo * t
+    return np.clip(a + 0.5, 0, 255).astype(np.uint8)
+
+
 def recolorear(rgb, laguna=None):
     f = rgb.astype(np.float32)
     r, g, b = f[..., 0], f[..., 1], f[..., 2]
@@ -101,9 +119,15 @@ def main(src, dst):
     os.makedirs(dst, exist_ok=True)
     resumen = {}
     for nombre, archivo in LAMINAS.items():
-        archivo, laguna = archivo if isinstance(archivo, tuple) else (archivo, None)
+        cajas = []
+        if isinstance(archivo, dict):
+            archivo, laguna, cajas = archivo['archivo'], archivo.get('laguna'), archivo.get('limpiar', [])
+        else:
+            archivo, laguna = archivo if isinstance(archivo, tuple) else (archivo, None)
         im = Image.open(os.path.join(src, archivo)).convert('RGB')
         rgb = np.asarray(im)
+        if cajas:
+            rgb = limpiar(rgb, cajas)
         (y0, y1, x0, x1), plano = mascara_plano(rgb)
         sub = recolorear(rgb[y0:y1, x0:x1], laguna)
         alfa = (plano * 255).astype(np.uint8)

@@ -35,3 +35,12 @@ crema #EFEEE9 y verde #04332F, fondos planos.
 
 `exportar.mjs` genera la versión de su constante `VERSION` (ahora v3); v1 y v2
 no se regeneran.
+- `Bahia-Mar-Master-Plan-v4.pdf`: 20 láminas, como la v3 pero con lo que el
+  folleto tenía y se había perdido. Comparaciones lado a lado con el original
+  en `salida/capturas-v4/comparar-NN.jpg` (`scripts/comparar.py v4`).
+  - `scripts/leyenda-etapas.py` -> `leyenda-etapas.json`: tipos, amenidades y
+    vialidad que cada lámina de etapa marca con un círculo (detectados en el PNG).
+  - `scripts/accesos-iconos.py` -> `capas-v4.json` + `img/iconos/`: accesos
+    (posición exacta del PSB), marcadores de la lámina de etapas e iconos de leyenda.
+  - `capas.js` dibuja accesos, marcadores y líneas sobre los planos al cargar;
+    `exportar.mjs` espera a que termine.

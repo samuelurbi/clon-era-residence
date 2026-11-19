@@ -1,0 +1,82 @@
+{
+ "1": {
+  "tipos": [
+   "E"
+  ],
+  "amenidades": [
+   "Recepción",
+   "Gimnasio",
+   "Parque infantil",
+   "Canchas deportivas",
+   "Restaurantes",
+   "Lagunas",
+   "Centro de atención integral",
+   "Área comercial",
+   "Hotel boutique",
+   "Piscinas",
+   "Coworking",
+   "Mirador",
+   "Centro de meditación y sanación"
+  ],
+  "vialidad": [
+   "Ingresos",
+   "Vías",
+   "Senderos peatonales",
+   "Estacionamientos"
+  ]
+ },
+ "2": {
+  "tipos": [
+   "D",
+   "E"
+  ],
+  "amenidades": [
+   "Parque infantil",
+   "Lagunas",
+   "Spa, chozas y meditación",
+   "Zona de parrilla",
+   "Aguas termales",
+   "Fogatas",
+   "Zona de senderismo",
+   "Cascada"
+  ],
+  "vialidad": [
+   "Ingresos",
+   "Vías",
+   "Senderos peatonales",
+   "Estacionamientos"
+  ]
+ },
+ "3": {
+  "tipos": [
+   "D"
+  ],
+  "amenidades": [
+   "Restaurantes",
+   "Lagunas"
+  ],
+  "vialidad": [
+   "Vías",
+   "Senderos peatonales",
+   "Estacionamientos"
+  ]
+ },
+ "4": {
+  "tipos": [
+   "A",
+   "B",
+   "C"
+  ],
+  "amenidades": [
+   "Casa club",
+   "Salón de fiestas",
+   "Piscinas"
+  ],
+  "vialidad": [
+   "Ingresos",
+   "Vías",
+   "Senderos peatonales",
+   "Estacionamientos"
+  ]
+ }
+}

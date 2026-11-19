@@ -25,6 +25,8 @@ const browser = await chromium.launch({ headless: true });
 const page = await browser.newPage({ viewport: { width: 1587, height: 1123 } });
 await page.goto(pathToFileURL(join(PRES, 'index.html')).href, { waitUntil: 'load' });
 await page.evaluate(() => document.fonts.ready);
+/* capas.js dibuja accesos, marcadores y líneas cuando ya hay fuentes e imágenes. */
+await page.waitForFunction(() => window.__capasListas === true, null, { timeout: 30000 });
 
 const informe = await page.evaluate(() => {
   const fallos = [];
@@ -64,14 +66,15 @@ const informe = await page.evaluate(() => {
     }
   });
   const minimo = Math.min(...[...document.querySelectorAll('.slide *')].filter((e) => e.childNodes.length && [...e.childNodes].some((c) => c.nodeType === 3 && c.textContent.trim())).map((e) => parseFloat(getComputedStyle(e).fontSize)));
+  document.querySelectorAll('[data-desborda]').forEach((b) => fallos.push('bloque de etapa que no cabe: ' + b.dataset.etapa));
   return { laminas: document.querySelectorAll('.slide').length, fuentes, fallos, minimo };
 });
 
 console.log(`láminas: ${informe.laminas} · fuentes: ${informe.fuentes.map(([f, ok]) => `${f} ${ok ? 'ok' : 'NO'}`).join(', ')} · letra mínima: ${informe.minimo}px (${(informe.minimo * 0.2646).toFixed(1)} mm en A3)`);
 console.log(informe.fallos.length ? informe.fallos.join('\n') : 'sin fallos de maquetación');
 
-/* v1 (14 láminas) y v2 (16) están congeladas en salida/; esto genera la v3 (20). */
-const VERSION = 'v3';
+/* v1 (14), v2 (16) y v3 (20) están congeladas en salida/; esto genera la v4 (20). */
+const VERSION = 'v4';
 const pdf = join(salida, `Bahia-Mar-Master-Plan-${VERSION}.pdf`);
 await page.pdf({ path: pdf, width: '420mm', height: '297mm', printBackground: true, preferCSSPageSize: true });
 console.log(`PDF: ${pdf} · ${(statSync(pdf).size / 1024 / 1024).toFixed(2)} MB`);
